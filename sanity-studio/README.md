@@ -88,6 +88,24 @@ O mesmo tipo **"Publicação"** serve para outros núcleos (Repositório, Cine
 Santo Amaro etc.) — basta escolher o núcleo correspondente no campo
 correspondente; cada página só mostra as publicações marcadas para ela.
 
+### Publicar um documento na página Biblioteca
+
+A página **Biblioteca** (`biblioteca.html`) mostra o acervo geral de
+documentos do Instituto — não é específica de um núcleo. Para colocar um
+documento lá:
+
+1. Clicar em **"Publicação"** → **"Create new"**.
+2. Preencher o **Título**, escolher o **Núcleo "Biblioteca (Acervo geral)"**,
+   o **Tipo** (Pesquisa/Artigo/Relatório/Dado), o **Resumo** e enviar o
+   **arquivo PDF** (ou colar um **link externo**).
+3. A **Data de publicação** define a ordem: os documentos aparecem sempre do
+   **mais recente para o mais antigo** — não é preciso reordenar nada na mão,
+   nem apagar os antigos.
+4. Clicar em **Publish**. O documento aparece na Biblioteca em segundos.
+
+Editar e despublicar/remover funciona do mesmo jeito descrito para notícias
+(abrir o item, alterar e **Publish** de novo; ou **Unpublish**/**Delete**).
+
 ---
 
 ## 3. Importante (segurança)

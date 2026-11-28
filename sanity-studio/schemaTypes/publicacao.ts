@@ -28,6 +28,7 @@ export const publicacao = defineType({
       type: 'string',
       options: {
         list: [
+          {title: 'Biblioteca (Acervo geral)', value: 'Biblioteca'},
           {title: 'Observatório do Santo Amaro', value: 'Observatório'},
           {title: 'Repositório Institucional', value: 'Repositório'},
           {title: 'Cine Santo Amaro', value: 'Cine Santo Amaro'},
