@@ -584,6 +584,13 @@
     }
   }
 
+  // Usado por sanity-transparencia.js (Portal da Transparência).
+  if (CONFIGURADO) {
+    window.AME_SANITY = {
+      consulta: consulta, escapaHTML: escapaHTML, portableTextHTML: portableTextHTML
+    };
+  }
+
   // ---- inicialização --------------------------------------------------
   // A home expõe uma promessa para o carrossel do topo (script.js) aguardar
   // os cartões dinâmicos antes de montar os slides.

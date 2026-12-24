@@ -108,6 +108,23 @@ Editar e despublicar/remover funciona do mesmo jeito descrito para notícias
 
 ---
 
+### Prestação de contas (Portal da Transparência)
+
+1. Clicar em **"Prestação de Contas / Transparência"** → **"Create new"**.
+2. Preencher **Título**, **Ano** e **Seção da página** (Prestação de Contas,
+   Relatórios e documentos ou Dados e Impactos).
+3. Escrever o **Resumo** e arrastar os **Documentos** (PDF, Excel ou Word).
+   Se quiser explicar as contas, usar **Informações completas**: o item ganha
+   uma página própria.
+4. Clicar em **Publish**. O cartão aparece na página do ano escolhido.
+
+- Anos novos (2027 em diante) entram no Portal sozinhos no primeiro item.
+- **Todo arquivo enviado é público.** Retirar antes CPF, endereço, telefone,
+  dados bancários e nomes de crianças e adolescentes.
+- Os documentos antigos, escritos direto no HTML, não aparecem no painel.
+
+---
+
 ## 3. Importante (segurança)
 
 - O painel tem login próprio do Sanity. Convide o presidente como membro do
